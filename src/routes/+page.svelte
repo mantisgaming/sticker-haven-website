@@ -75,7 +75,6 @@
         <ul>
             <li>Rush turnaround (2-3 days)</li>
             <li>Standard turnaround (3-5 days)</li>
-            <li>Pickup near WPI</li>
             <li>Shipping within the US for $11</li>
         </ul>
     </div>
